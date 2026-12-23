@@ -1,0 +1,17 @@
+[package]
+name = "fjell-core"
+description = "Fjell reader, store and collection contracts with a verified copy operation."
+version = "0.1.0-alpha.1"
+edition = "2024"
+rust-version = "1.89"
+license = "Apache-2.0"
+repository = "https://github.com/fjellgrunn/rust-core"
+publish = false
+include = ["src/**", "tests/**", "fixtures/**", "docs/**", "AGENTS.md", "LICENSE", "README.md", "Cargo.toml", "Cargo.lock"]
+
+
+[dependencies]
+fjell-types = { git = "https://github.com/fjellgrunn/rust-types", rev = "8144ad7eb88e73355369874c2d8804a535d7ad74" }
+
+
+[dev-dependencies]
