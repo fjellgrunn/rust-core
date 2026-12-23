@@ -11,7 +11,7 @@ include = ["src/**", "tests/**", "fixtures/**", "docs/**", "AGENTS.md", "LICENSE
 
 
 [dependencies]
-fjell-types = { git = "https://github.com/fjellgrunn/rust-types", rev = "8144ad7eb88e73355369874c2d8804a535d7ad74" }
+fjell-types = { git = "https://github.com/fjellgrunn/rust-types", rev = "30fabcb2547019050ce87bb88fb2a0e5c5b86843" }
 
 
 [dev-dependencies]
