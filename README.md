@@ -1,4 +1,10 @@
+[![Fjell Core · Rust. Keys and shared operations.](https://raw.githubusercontent.com/fjellgrunn/.github/852d51c72c2be6148576036a765d66b113c54f45/art/rust-core.jpg)](https://getfjell.com/core.html?language=rust)
+
+[Field guide](https://getfjell.com/core.html?language=rust) · [Diagram](https://getfjell.com/diagrams.html?language=rust#flow-core) · [Connections](https://getfjell.com/architecture.html?language=rust#part-core) · [Playbook](https://github.com/fjellgrunn/rust-core/blob/a602d1ae9855724473ce6608e3fe611f3bc51943/docs/playbooks.md) · [For agents](https://getfjell.com/agents.html)
+
 # Fjell core for Rust
+
+> Use the shared key operations when several layers name the same record. Keep the order of parents intact through a round trip.
 
 **Source preview · Rust 1.89+ · Apache-2.0**
 
